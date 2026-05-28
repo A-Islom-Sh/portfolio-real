@@ -1,0 +1,91 @@
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Navigation, Pagination, Scrollbar, A11y } from 'swiper/modules';
+
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
+import '../css/projects.css';
+import '../css/global.css';
+import rawg from '../images/rawg.png';
+import wezzy from '../images/wezzy.png';
+import spotify from '../images/spotify.png';
+import divesea from '../images/divesea.png';
+
+const Projects = () => {
+  return (
+    <div className='projects'>
+      <Swiper
+      modules={[Navigation, Pagination, Scrollbar, A11y]}
+      spaceBetween={0}
+      slidesPerView={1}
+      pagination={{ clickable: true }}
+      breakpoints={{
+        560: {
+          slidesPerView: 2,
+          spaceBetween: 20
+        },
+        840: {
+          slidesPerView: 3,
+          spaceBetween: 30
+        },
+      }}
+      >
+        <SwiperSlide className='slide'>
+          <img src={rawg} alt="" />
+          <div className="info-container">
+            <h4>Sticky Bento</h4>
+            <h5 className='color-2'> #VanillaJS #FrontEnd #HTML #CSS #Solo</h5>
+            {/* <a href='silaka' target='_blank'>view</a> */}
+          </div>
+        </SwiperSlide>
+
+        <SwiperSlide className='slide'>
+          <img src={spotify} alt="" />
+          <div className="info-container">
+            <h4>Spotify Like Audio Player</h4>
+            <h5 className='color-2'>#API #VanillaJS #FrontEnd #HTML #CSS #Solo</h5>
+            {/* <a href='silka' target='_blank'>view</a> */}
+          </div>
+        </SwiperSlide>
+        
+        <SwiperSlide className='slide'>
+          <img src={divesea} alt="" />
+          <div className="info-container">
+            <h4>Divesea NFT Marketplace</h4>
+            <h5 className='color-2'>#VanillaJS #FrontEnd #HTML #CSS #Team</h5>
+            {/* <a href='silka' target='_blank'>view</a> */}
+          </div>
+        </SwiperSlide>
+        
+        <SwiperSlide className='slide'>
+          <img src={wezzy} alt="" />
+          <div className="info-container">
+            <h4>Wezzy | Weather App</h4>
+            <h5 className='color-2'>#API #VanillaJS #FrontEnd #HTML #CSS #Solo</h5>
+            {/* <a href='silka' target='_blank'>view</a> */}
+          </div>
+        </SwiperSlide>
+        <SwiperSlide className='slide'>
+          <img src={rawg} alt="" />
+          <div className="info-container">
+            <h4>Divesea NFT Marketplace</h4>
+            <h5 className='color-2'>#VanillaJS #FrontEnd #HTML #CSS #Team</h5>
+            {/* <a href='silka' target='_blank'>view</a> */}
+          </div>
+        </SwiperSlide>
+        <SwiperSlide className='slide'>
+          <img src={rawg} alt="" />
+          <div className="info-container">
+            <h4>Divesea NFT Marketplace</h4>
+            <h5 className='color-2'>#VanillaJS #FrontEnd #HTML #CSS #Team</h5>
+            {/* <a href='silka' target='_blank'>view</a> */}
+          </div>
+        </SwiperSlide>
+      </Swiper>
+      <div  id="qualification"></div>
+    </div>
+  )
+}
+
+export default Projects
+
